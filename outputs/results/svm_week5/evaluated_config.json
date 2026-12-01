@@ -1,0 +1,17 @@
+{
+    "experiment": 21,
+    "stage": "hog_optimization",
+    "preprocessing": "original",
+    "kernel": "rbf",
+    "C": 1.0,
+    "class_weight": "balanced",
+    "gamma": "scale",
+    "orientations": 6,
+    "cell_size": 4,
+    "cells_per_block": [
+        2,
+        2
+    ],
+    "block_norm": "L2-Hys",
+    "feature_count": 864
+}
