@@ -1,0 +1,29 @@
+=== FINAL UNIFIED TEST SET BENCHMARK (n = 624) ===
+
+Model: HOG + SVM
+  Accuracy:  0.8542
+  Precision: 0.8147
+  Recall:    0.9923
+  F1 Score:  0.8948
+  Confusion Matrix: [[146, 88], [3, 387]]
+
+Model: CNN (Original)
+  Accuracy:  0.8750
+  Precision: 0.8436
+  Recall:    0.9821
+  F1 Score:  0.9076
+  Confusion Matrix: [[163, 71], [7, 383]]
+
+Model: CNN CLAHE (τ=0.50)
+  Accuracy:  0.9038
+  Precision: 0.8986
+  Recall:    0.9538
+  F1 Score:  0.9254
+  Confusion Matrix: [[192, 42], [18, 372]]
+
+Model: CNN CLAHE (τ=0.21)
+  Accuracy:  0.8574
+  Precision: 0.8237
+  Recall:    0.9821
+  F1 Score:  0.8959
+  Confusion Matrix: [[152, 82], [7, 383]]
