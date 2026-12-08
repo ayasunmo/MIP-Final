@@ -1,0 +1,4 @@
+split,images,height,width,dtype,normal,pneumonia,constant_images,all_zero_images
+train,3882,28,28,uint8,388,3494,0,0
+val,524,28,28,uint8,135,389,0,0
+test,624,28,28,uint8,234,390,0,0

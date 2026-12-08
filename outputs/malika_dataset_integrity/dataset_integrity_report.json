@@ -1,0 +1,151 @@
+{
+  "split_integrity": [
+    {
+      "split": "train",
+      "images": 3882,
+      "height": 28,
+      "width": 28,
+      "dtype": "uint8",
+      "normal": 388,
+      "pneumonia": 3494,
+      "constant_images": 0,
+      "all_zero_images": 0
+    },
+    {
+      "split": "val",
+      "images": 524,
+      "height": 28,
+      "width": 28,
+      "dtype": "uint8",
+      "normal": 135,
+      "pneumonia": 389,
+      "constant_images": 0,
+      "all_zero_images": 0
+    },
+    {
+      "split": "test",
+      "images": 624,
+      "height": 28,
+      "width": 28,
+      "dtype": "uint8",
+      "normal": 234,
+      "pneumonia": 390,
+      "constant_images": 0,
+      "all_zero_images": 0
+    }
+  ],
+  "duplicate_groups_total": 26,
+  "duplicate_groups_within_split": 18,
+  "duplicate_groups_across_splits": 8,
+  "rows_in_cross_split_groups": 18,
+  "cross_split_groups_train_validation": 8,
+  "conflicting_label_groups": 0,
+  "cross_split_duplicate_members": [
+    [
+      {
+        "split": "train",
+        "index": 221,
+        "label": 1
+      },
+      {
+        "split": "train",
+        "index": 2327,
+        "label": 1
+      },
+      {
+        "split": "val",
+        "index": 172,
+        "label": 1
+      }
+    ],
+    [
+      {
+        "split": "train",
+        "index": 492,
+        "label": 1
+      },
+      {
+        "split": "val",
+        "index": 236,
+        "label": 1
+      }
+    ],
+    [
+      {
+        "split": "train",
+        "index": 1067,
+        "label": 1
+      },
+      {
+        "split": "train",
+        "index": 2847,
+        "label": 1
+      },
+      {
+        "split": "val",
+        "index": 253,
+        "label": 1
+      }
+    ],
+    [
+      {
+        "split": "train",
+        "index": 1344,
+        "label": 1
+      },
+      {
+        "split": "val",
+        "index": 473,
+        "label": 1
+      }
+    ],
+    [
+      {
+        "split": "train",
+        "index": 1500,
+        "label": 1
+      },
+      {
+        "split": "val",
+        "index": 61,
+        "label": 1
+      }
+    ],
+    [
+      {
+        "split": "train",
+        "index": 2300,
+        "label": 1
+      },
+      {
+        "split": "val",
+        "index": 302,
+        "label": 1
+      }
+    ],
+    [
+      {
+        "split": "train",
+        "index": 2968,
+        "label": 1
+      },
+      {
+        "split": "val",
+        "index": 244,
+        "label": 1
+      }
+    ],
+    [
+      {
+        "split": "train",
+        "index": 3096,
+        "label": 1
+      },
+      {
+        "split": "val",
+        "index": 105,
+        "label": 1
+      }
+    ]
+  ]
+}
