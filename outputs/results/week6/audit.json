@@ -1,0 +1,185 @@
+{
+  "excluded_validation_indices": [
+    61,
+    105,
+    172,
+    236,
+    244,
+    253,
+    302,
+    473
+  ],
+  "test_overlap_indices": [],
+  "model_sha256": {
+    "SVM original": "945ff471636100148698d631fefed5342307a7c70f1d7ad6de3c5302699406ed",
+    "SVM clahe": "3dfd8d5794e4c2227d17a50f993b825b7083d761aedd8a2c60a7e5e8d3e4b823",
+    "SVM hist_eq": "928775bb5765f35382cf0300c7230c241fca190d396326e54c5444c3ec00961d",
+    "CNN original": "6e673ae198e5a5b1fe478147b4ee7fe3bbde923b1bd4004ef8db6672daa0bfad",
+    "CNN clahe": "b321981619d2ab04d5b82f4c7fd57fbd6224def13f2ce3b68c9d385217e1a414",
+    "CNN hist_eq": "8a946a5b1e81be74d416ea1810f48627188fd224051523243bd915def6bb9cd4",
+    "SVM optimized": "c862e35c7d15409d4394516d579d21c2a197a3727dc1ee83f8c68eb106f93c37",
+    "SVM CNN-branch baseline": "b2fc575287aa5e712f42b6808c02175cfcef72c8a6e7be3df9b7df398b3f6b82",
+    "CNN clahe threshold 0.21": "b321981619d2ab04d5b82f4c7fd57fbd6224def13f2ce3b68c9d385217e1a414"
+  },
+  "reproduction_checks": [
+    {
+      "model": "SVM optimized",
+      "split": "test",
+      "expected": [
+        129,
+        105,
+        1,
+        389
+      ],
+      "actual": [
+        129,
+        105,
+        1,
+        389
+      ],
+      "matches": true
+    },
+    {
+      "model": "SVM CNN-branch baseline",
+      "split": "test",
+      "expected": [
+        146,
+        88,
+        3,
+        387
+      ],
+      "actual": [
+        146,
+        88,
+        3,
+        387
+      ],
+      "matches": true
+    },
+    {
+      "model": "CNN original",
+      "split": "test",
+      "expected": [
+        163,
+        71,
+        7,
+        383
+      ],
+      "actual": [
+        163,
+        71,
+        7,
+        383
+      ],
+      "matches": true
+    },
+    {
+      "model": "CNN clahe",
+      "split": "test",
+      "expected": [
+        192,
+        42,
+        18,
+        372
+      ],
+      "actual": [
+        192,
+        42,
+        18,
+        372
+      ],
+      "matches": true
+    },
+    {
+      "model": "CNN clahe threshold 0.21",
+      "split": "test",
+      "expected": [
+        152,
+        82,
+        7,
+        383
+      ],
+      "actual": [
+        152,
+        82,
+        7,
+        383
+      ],
+      "matches": true
+    },
+    {
+      "model": "SVM original",
+      "split": "validation",
+      "expected": [
+        107,
+        28,
+        14,
+        375
+      ],
+      "actual": [
+        107,
+        28,
+        14,
+        375
+      ],
+      "matches": true
+    },
+    {
+      "model": "SVM clahe",
+      "split": "validation",
+      "expected": [
+        100,
+        35,
+        21,
+        368
+      ],
+      "actual": [
+        100,
+        35,
+        21,
+        368
+      ],
+      "matches": true
+    },
+    {
+      "model": "SVM hist_eq",
+      "split": "validation",
+      "expected": [
+        107,
+        28,
+        16,
+        373
+      ],
+      "actual": [
+        107,
+        28,
+        16,
+        373
+      ],
+      "matches": true
+    },
+    {
+      "model": "CNN clahe",
+      "split": "validation",
+      "expected": [
+        133,
+        2,
+        32,
+        357
+      ],
+      "actual": [
+        133,
+        2,
+        32,
+        357
+      ],
+      "matches": true
+    }
+  ],
+  "caveats": [
+    "No fitting or test-based tuning performed.",
+    "All saved models evaluated on test for descriptive comparison; test is not a fresh holdout for all models.",
+    "Saved CLAHE CNN includes extra regularization; checkpoint comparison is not a controlled preprocessing ablation.",
+    "Duplicate-filtered validation is a sensitivity analysis, not an independent model-selection set."
+  ]
+}
