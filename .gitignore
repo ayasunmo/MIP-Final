@@ -18,3 +18,6 @@ outputs/malika_preprocessing/processed/
 
 # Pytest cache
 .pytest_cache/
+
+# Downloaded Week 6 source snapshots
+outputs/team_week6_reference/

@@ -1,0 +1,527 @@
+{
+  "overall_status": "PASS",
+  "scope": "Saved-artifact arithmetic, provenance and paired prediction audit; no model training or inference was performed.",
+  "input_files": {
+    "metrics_csv": "outputs\\team_week6_reference\\unified_metrics.csv",
+    "provenance_json": "outputs\\team_week6_reference\\audit.json",
+    "predictions_csv": "outputs\\team_week6_reference\\predictions.csv"
+  },
+  "metric_table": {
+    "rows": 27,
+    "models_or_threshold_scenarios": 9,
+    "arithmetic_issues": [],
+    "split_size_issues": []
+  },
+  "per_image_prediction_checks": {
+    "models": 9,
+    "rows_per_model_and_split": {
+      "SVM original": {
+        "validation": 524,
+        "validation_no_train_duplicates": 516,
+        "test": 624
+      },
+      "SVM clahe": {
+        "validation": 524,
+        "validation_no_train_duplicates": 516,
+        "test": 624
+      },
+      "SVM hist_eq": {
+        "validation": 524,
+        "validation_no_train_duplicates": 516,
+        "test": 624
+      },
+      "CNN original": {
+        "validation": 524,
+        "validation_no_train_duplicates": 516,
+        "test": 624
+      },
+      "CNN clahe": {
+        "validation": 524,
+        "validation_no_train_duplicates": 516,
+        "test": 624
+      },
+      "CNN hist_eq": {
+        "validation": 524,
+        "validation_no_train_duplicates": 516,
+        "test": 624
+      },
+      "SVM optimized": {
+        "validation": 524,
+        "validation_no_train_duplicates": 516,
+        "test": 624
+      },
+      "SVM CNN-branch baseline": {
+        "validation": 524,
+        "validation_no_train_duplicates": 516,
+        "test": 624
+      },
+      "CNN clahe threshold 0.21": {
+        "validation": 524,
+        "validation_no_train_duplicates": 516,
+        "test": 624
+      }
+    },
+    "confusion_matrix_mismatches_vs_metrics_csv": [],
+    "missing_model_or_split_coverage": [],
+    "unexpected_or_missing_prediction_indices": [],
+    "true_label_sequence_mismatches": []
+  },
+  "source_audit": {
+    "reproduction_checks_total": 9,
+    "reproduction_checks_failed": [],
+    "validation_duplicate_indices": [
+      61,
+      105,
+      172,
+      236,
+      244,
+      253,
+      302,
+      473
+    ],
+    "test_overlap_indices": [],
+    "same_checkpoint_for_clahe_threshold_scenarios": true,
+    "caveats": [
+      "No fitting or test-based tuning performed.",
+      "All saved models evaluated on test for descriptive comparison; test is not a fresh holdout for all models.",
+      "Saved CLAHE CNN includes extra regularization; checkpoint comparison is not a controlled preprocessing ablation.",
+      "Duplicate-filtered validation is a sensitivity analysis, not an independent model-selection set."
+    ]
+  },
+  "test_metrics_posthoc_bootstrap": {
+    "SVM original": {
+      "samples": 624,
+      "confusion_matrix": {
+        "tn": 116,
+        "fp": 118,
+        "fn": 3,
+        "tp": 387
+      },
+      "point_estimate": {
+        "accuracy": 0.8060897435897436,
+        "macro_f1": 0.7610141326538686,
+        "recall": 0.9923076923076923,
+        "specificity": 0.49572649572649574
+      },
+      "bootstrap_95_ci": {
+        "accuracy": [
+          0.7740384615384616,
+          0.8381410256410257
+        ],
+        "macro_f1": [
+          0.7233964292787822,
+          0.7982231852654388
+        ]
+      },
+      "bootstrap_replicates": 4000,
+      "bootstrap_seed": 2100
+    },
+    "SVM clahe": {
+      "samples": 624,
+      "confusion_matrix": {
+        "tn": 98,
+        "fp": 136,
+        "fn": 13,
+        "tp": 377
+      },
+      "point_estimate": {
+        "accuracy": 0.7612179487179487,
+        "macro_f1": 0.7015552024652125,
+        "recall": 0.9666666666666667,
+        "specificity": 0.4188034188034188
+      },
+      "bootstrap_95_ci": {
+        "accuracy": [
+          0.7275641025641025,
+          0.7964743589743589
+        ],
+        "macro_f1": [
+          0.6614954980981271,
+          0.7409761718895209
+        ]
+      },
+      "bootstrap_replicates": 4000,
+      "bootstrap_seed": 2101
+    },
+    "SVM hist_eq": {
+      "samples": 624,
+      "confusion_matrix": {
+        "tn": 109,
+        "fp": 125,
+        "fn": 4,
+        "tp": 386
+      },
+      "point_estimate": {
+        "accuracy": 0.7932692307692307,
+        "macro_f1": 0.7425339120477727,
+        "recall": 0.9897435897435898,
+        "specificity": 0.4658119658119658
+      },
+      "bootstrap_95_ci": {
+        "accuracy": [
+          0.7612179487179487,
+          0.8253205128205128
+        ],
+        "macro_f1": [
+          0.7032264610389611,
+          0.7800751879699248
+        ]
+      },
+      "bootstrap_replicates": 4000,
+      "bootstrap_seed": 2102
+    },
+    "CNN original": {
+      "samples": 624,
+      "confusion_matrix": {
+        "tn": 163,
+        "fp": 71,
+        "fn": 7,
+        "tp": 383
+      },
+      "point_estimate": {
+        "accuracy": 0.875,
+        "macro_f1": 0.8572568157289662,
+        "recall": 0.982051282051282,
+        "specificity": 0.6965811965811965
+      },
+      "bootstrap_95_ci": {
+        "accuracy": [
+          0.8477564102564102,
+          0.9006410256410257
+        ],
+        "macro_f1": [
+          0.8260160857908847,
+          0.8859531887186868
+        ]
+      },
+      "bootstrap_replicates": 4000,
+      "bootstrap_seed": 2103
+    },
+    "CNN clahe": {
+      "samples": 624,
+      "confusion_matrix": {
+        "tn": 192,
+        "fp": 42,
+        "fn": 18,
+        "tp": 372
+      },
+      "point_estimate": {
+        "accuracy": 0.9038461538461539,
+        "macro_f1": 0.8951189995966116,
+        "recall": 0.9538461538461539,
+        "specificity": 0.8205128205128205
+      },
+      "bootstrap_95_ci": {
+        "accuracy": [
+          0.8798076923076923,
+          0.9278846153846154
+        ],
+        "macro_f1": [
+          0.8679484321697934,
+          0.9203719526403976
+        ]
+      },
+      "bootstrap_replicates": 4000,
+      "bootstrap_seed": 2104
+    },
+    "CNN hist_eq": {
+      "samples": 624,
+      "confusion_matrix": {
+        "tn": 116,
+        "fp": 118,
+        "fn": 0,
+        "tp": 390
+      },
+      "point_estimate": {
+        "accuracy": 0.8108974358974359,
+        "macro_f1": 0.7657270124085269,
+        "recall": 1.0,
+        "specificity": 0.49572649572649574
+      },
+      "bootstrap_95_ci": {
+        "accuracy": [
+          0.7788461538461539,
+          0.8413461538461539
+        ],
+        "macro_f1": [
+          0.7265745716196583,
+          0.802150974025974
+        ]
+      },
+      "bootstrap_replicates": 4000,
+      "bootstrap_seed": 2105
+    },
+    "SVM optimized": {
+      "samples": 624,
+      "confusion_matrix": {
+        "tn": 129,
+        "fp": 105,
+        "fn": 1,
+        "tp": 389
+      },
+      "point_estimate": {
+        "accuracy": 0.8301282051282052,
+        "macro_f1": 0.7944408532643827,
+        "recall": 0.9974358974358974,
+        "specificity": 0.5512820512820513
+      },
+      "bootstrap_95_ci": {
+        "accuracy": [
+          0.8012820512820513,
+          0.8589743589743589
+        ],
+        "macro_f1": [
+          0.759209713932908,
+          0.8279549268760489
+        ]
+      },
+      "bootstrap_replicates": 4000,
+      "bootstrap_seed": 2106
+    },
+    "SVM CNN-branch baseline": {
+      "samples": 624,
+      "confusion_matrix": {
+        "tn": 146,
+        "fp": 88,
+        "fn": 3,
+        "tp": 387
+      },
+      "point_estimate": {
+        "accuracy": 0.8541666666666666,
+        "macro_f1": 0.8285998883170589,
+        "recall": 0.9923076923076923,
+        "specificity": 0.6239316239316239
+      },
+      "bootstrap_95_ci": {
+        "accuracy": [
+          0.8253205128205128,
+          0.8814102564102564
+        ],
+        "macro_f1": [
+          0.7949417965343344,
+          0.8600414078674948
+        ]
+      },
+      "bootstrap_replicates": 4000,
+      "bootstrap_seed": 2107
+    },
+    "CNN clahe threshold 0.21": {
+      "samples": 624,
+      "confusion_matrix": {
+        "tn": 152,
+        "fp": 82,
+        "fn": 7,
+        "tp": 383
+      },
+      "point_estimate": {
+        "accuracy": 0.8573717948717948,
+        "macro_f1": 0.834721664211419,
+        "recall": 0.982051282051282,
+        "specificity": 0.6495726495726496
+      },
+      "bootstrap_95_ci": {
+        "accuracy": [
+          0.8285256410256411,
+          0.8830128205128205
+        ],
+        "macro_f1": [
+          0.8007662835249043,
+          0.8648734898563939
+        ]
+      },
+      "bootstrap_replicates": 4000,
+      "bootstrap_seed": 2108
+    }
+  },
+  "paired_test_prediction_comparisons": [
+    {
+      "model_a": "CNN original",
+      "model_b": "CNN clahe",
+      "samples": 624,
+      "macro_f1_difference_b_minus_a": 0.037862183867645394,
+      "paired_bootstrap_95_ci": [
+        0.011929658760061357,
+        0.0649386943967234
+      ],
+      "error_overlap": {
+        "both_wrong": 42,
+        "only_model_a_wrong": 36,
+        "only_model_b_wrong": 18,
+        "both_correct": 528
+      },
+      "bootstrap_replicates": 4000,
+      "bootstrap_seed": 7300
+    },
+    {
+      "model_a": "CNN original",
+      "model_b": "CNN hist_eq",
+      "samples": 624,
+      "macro_f1_difference_b_minus_a": -0.09152980332043925,
+      "paired_bootstrap_95_ci": [
+        -0.12695854490422676,
+        -0.05569078678801764
+      ],
+      "error_overlap": {
+        "both_wrong": 62,
+        "only_model_a_wrong": 16,
+        "only_model_b_wrong": 56,
+        "both_correct": 490
+      },
+      "bootstrap_replicates": 4000,
+      "bootstrap_seed": 7301
+    },
+    {
+      "model_a": "SVM original",
+      "model_b": "SVM clahe",
+      "samples": 624,
+      "macro_f1_difference_b_minus_a": -0.05945893018865611,
+      "paired_bootstrap_95_ci": [
+        -0.09599315129676689,
+        -0.022111321856512656
+      ],
+      "error_overlap": {
+        "both_wrong": 99,
+        "only_model_a_wrong": 22,
+        "only_model_b_wrong": 50,
+        "both_correct": 453
+      },
+      "bootstrap_replicates": 4000,
+      "bootstrap_seed": 7302
+    },
+    {
+      "model_a": "SVM original",
+      "model_b": "SVM hist_eq",
+      "samples": 624,
+      "macro_f1_difference_b_minus_a": -0.018480220606095887,
+      "paired_bootstrap_95_ci": [
+        -0.049832796051749284,
+        0.011481559200625546
+      ],
+      "error_overlap": {
+        "both_wrong": 103,
+        "only_model_a_wrong": 18,
+        "only_model_b_wrong": 26,
+        "both_correct": 477
+      },
+      "bootstrap_replicates": 4000,
+      "bootstrap_seed": 7303
+    },
+    {
+      "model_a": "SVM optimized",
+      "model_b": "SVM CNN-branch baseline",
+      "samples": 624,
+      "macro_f1_difference_b_minus_a": 0.034159035052676145,
+      "paired_bootstrap_95_ci": [
+        0.003992497544752394,
+        0.06472745335358576
+      ],
+      "error_overlap": {
+        "both_wrong": 72,
+        "only_model_a_wrong": 34,
+        "only_model_b_wrong": 19,
+        "both_correct": 499
+      },
+      "bootstrap_replicates": 4000,
+      "bootstrap_seed": 7304
+    },
+    {
+      "model_a": "CNN clahe",
+      "model_b": "CNN clahe threshold 0.21",
+      "samples": 624,
+      "macro_f1_difference_b_minus_a": -0.06039733538519254,
+      "paired_bootstrap_95_ci": [
+        -0.08759793622058876,
+        -0.03506139346329018
+      ],
+      "error_overlap": {
+        "both_wrong": 49,
+        "only_model_a_wrong": 11,
+        "only_model_b_wrong": 40,
+        "both_correct": 524
+      },
+      "bootstrap_replicates": 4000,
+      "bootstrap_seed": 7305
+    },
+    {
+      "model_a": "SVM original",
+      "model_b": "CNN original",
+      "samples": 624,
+      "macro_f1_difference_b_minus_a": 0.09624268307509753,
+      "paired_bootstrap_95_ci": [
+        0.058644022501607385,
+        0.13625458712633853
+      ],
+      "error_overlap": {
+        "both_wrong": 56,
+        "only_model_a_wrong": 65,
+        "only_model_b_wrong": 22,
+        "both_correct": 481
+      },
+      "bootstrap_replicates": 4000,
+      "bootstrap_seed": 7306
+    },
+    {
+      "model_a": "SVM clahe",
+      "model_b": "CNN clahe",
+      "samples": 624,
+      "macro_f1_difference_b_minus_a": 0.19356379713139904,
+      "paired_bootstrap_95_ci": [
+        0.15287997365954964,
+        0.2357466343802641
+      ],
+      "error_overlap": {
+        "both_wrong": 40,
+        "only_model_a_wrong": 109,
+        "only_model_b_wrong": 20,
+        "both_correct": 455
+      },
+      "bootstrap_replicates": 4000,
+      "bootstrap_seed": 7307
+    },
+    {
+      "model_a": "SVM hist_eq",
+      "model_b": "CNN hist_eq",
+      "samples": 624,
+      "macro_f1_difference_b_minus_a": 0.02319310036075417,
+      "paired_bootstrap_95_ci": [
+        -0.01837395731826641,
+        0.062028026145036
+      ],
+      "error_overlap": {
+        "both_wrong": 87,
+        "only_model_a_wrong": 42,
+        "only_model_b_wrong": 31,
+        "both_correct": 464
+      },
+      "bootstrap_replicates": 4000,
+      "bootstrap_seed": 7308
+    }
+  ],
+  "interpretation_flags": [
+    {
+      "id": "cnn_training_recipe_mismatch",
+      "severity": "high",
+      "finding": "The saved CLAHE CNN checkpoint is explicitly labelled regularized_checkpoint; the CNN run log documents 25 epochs, altered learning rate/dropout, class weights and augmentation for this run, unlike the 15-epoch Original and Histogram Equalization runs.",
+      "impact": "Checkpoint differences cannot be attributed to preprocessing alone."
+    },
+    {
+      "id": "test_is_retrospective",
+      "severity": "high",
+      "finding": "The source audit states that Test is not a fresh holdout for all evaluated checkpoints.",
+      "impact": "Test results and bootstrap intervals are retrospective descriptive evidence, not untouched prospective estimates."
+    },
+    {
+      "id": "validation_exact_duplicates",
+      "severity": "medium",
+      "finding": "The source audit lists 8 exact Train-Validation duplicate indices; the Week 6 table contains both 524-row and 516-row validation views.",
+      "impact": "Filtered Validation is a sensitivity analysis and does not establish patient-level separation."
+    },
+    {
+      "id": "threshold_scenario_is_same_checkpoint",
+      "severity": "info",
+      "finding": "CNN clahe and CNN clahe threshold 0.21 have identical saved checkpoint SHA-256 values.",
+      "impact": "They are threshold scenarios for one checkpoint, not two independently trained models."
+    }
+  ],
+  "important_note": "PASS means the saved artifacts are structurally and arithmetically consistent. It does not establish patient-level independence, clinical validity, causal preprocessing effects, or a fresh untouched test estimate."
+}
